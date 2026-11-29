@@ -44,6 +44,7 @@ parse_model_configs <- function(yaml_path) {
         thinking_budget = model$thinking_budget %||% 2000,
         base_url = model$base_url %||% NULL,
         api_key_env = model$api_key_env %||% NULL,
+        api_args = model$api_args %||% NULL,
         max_active = model$max_active %||% NULL,
         rpm = model$rpm %||% NULL
       )
